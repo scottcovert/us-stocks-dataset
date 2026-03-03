@@ -1,0 +1,3 @@
+*.png binary
+*.json linguist-language=JSON
+*.csv linguist-language=CSV
