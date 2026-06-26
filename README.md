@@ -1,5 +1,9 @@
 # US Stocks Dataset
 
+<!-- LAST-UPDATED-START -->
+Last updated: **2026-06-25**.
+<!-- LAST-UPDATED-END -->
+
 A comprehensive, ready-to-use dataset of **5,000+ US-listed stocks** with company profiles, industry classifications, custom industry icons, and company logos.
 
 This kind of all-in-one, immediately usable stock dataset is surprisingly hard to find online — so here it is.
